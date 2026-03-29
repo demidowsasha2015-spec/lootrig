@@ -1,0 +1,48 @@
+{
+  "cpus": [
+    {"name": "Intel Core i3-12100F", "price": 7500, "performance": 45},
+    {"name": "Intel Core i5-12400F", "price": 11500, "performance": 65},
+    {"name": "AMD Ryzen 5 5600", "price": 10500, "performance": 62},
+    {"name": "AMD Ryzen 5 7600", "price": 18000, "performance": 78},
+    {"name": "Intel Core i5-13400F", "price": 14500, "performance": 72},
+    {"name": "Intel Core i7-13700K", "price": 32000, "performance": 92},
+    {"name": "AMD Ryzen 7 7800X3D", "price": 38000, "performance": 98}
+  ],
+  "gpus": [
+    {"name": "RTX 3060 12GB", "price": 25000, "performance": 55},
+    {"name": "RTX 4060 8GB", "price": 30000, "performance": 62},
+    {"name": "RTX 4060 Ti 8GB", "price": 37000, "performance": 70},
+    {"name": "RTX 4070 12GB", "price": 55000, "performance": 85},
+    {"name": "RX 6600 8GB", "price": 20000, "performance": 50},
+    {"name": "RX 6700 XT 12GB", "price": 32000, "performance": 68},
+    {"name": "RX 7800 XT 16GB", "price": 55000, "performance": 86},
+    {"name": "RTX 4070 Ti Super", "price": 82000, "performance": 95}
+  ],
+  "motherboards": [
+    {"name": "H610M", "price": 6000, "socket": "LGA1700"},
+    {"name": "B660M", "price": 8500, "socket": "LGA1700"},
+    {"name": "B760M", "price": 10000, "socket": "LGA1700"},
+    {"name": "B550", "price": 8000, "socket": "AM4"},
+    {"name": "B650", "price": 12000, "socket": "AM5"}
+  ],
+  "ram": [
+    {"name": "DDR4 16GB 3200MHz", "price": 4000},
+    {"name": "DDR4 32GB 3200MHz", "price": 7500},
+    {"name": "DDR5 16GB 5200MHz", "price": 5500},
+    {"name": "DDR5 32GB 5600MHz", "price": 10000}
+  ],
+  "storage": [
+    {"name": "SSD 512GB M.2", "price": 3500},
+    {"name": "SSD 1TB M.2", "price": 5500},
+    {"name": "SSD 2TB M.2", "price": 9500}
+  ],
+  "psu": [
+    {"name": "600W Bronze", "price": 4500},
+    {"name": "750W Bronze", "price": 6500},
+    {"name": "850W Gold", "price": 9000}
+  ],
+  "cases": [
+    {"name": "Корпус Mid Tower", "price": 4000},
+    {"name": "Корпус с 4 вентиляторами", "price": 6000}
+  ]
+}

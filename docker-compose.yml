@@ -1,0 +1,14 @@
+services:
+  bot:
+    build: .
+    container_name: pc-build-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      SHARED_DIR: /app/shared
+    volumes:
+      - bot_shared:/app/shared
+
+volumes:
+  bot_shared:

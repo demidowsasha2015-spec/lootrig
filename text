@@ -1,0 +1,17 @@
+pc_builder_bot/
+│
+├── .env                     # ваши секретные ключи
+├── .env.example             # шаблон для примера
+├── requirements.txt         # зависимости
+├── bot.py                   # главный файл бота
+├── config.py                # настройки
+├── handlers/
+│   ├── __init__.py
+│   ├── start.py             # команды /start, /help
+│   └── build.py             # логика подбора сборки
+├── utils/
+│   ├── __init__.py
+│   ├── db.py                # работа с SQLite
+│   └── images.py            # генерация картинок
+└── data/
+    └── components.json      # база комплектующих
